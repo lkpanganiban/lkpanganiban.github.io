@@ -6,8 +6,7 @@
   <meta name="description" content="Ian Panganiban — software engineer working across geospatial, machine learning, cloud infrastructure and web development. Projects, talks and writing.">
   <meta name="keywords" content="Ian Panganiban, lkpanganiban, software engineer, geospatial, GIS, machine learning, DevOps, Python">
   <meta name="author" content="Ian Panganiban">
-  <meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#ffffff">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Ian Panganiban — Software Engineer">
   <meta property="og:description" content="Geospatial, machine learning, cloud infrastructure and web development. Selected work, talks and writing.">
@@ -34,6 +33,7 @@
       </button>
       <ul class="nav-links" id="primary-nav">
         <li><a href="#about-me">About</a></li>
+        <li><a href="#offerings">Offerings</a></li>
         <li><a href="#projects">Work</a></li>
         <li><a href="#talks">Talks</a></li>
         <li><a href="#career">Career</a></li>
@@ -70,9 +70,15 @@
           <img class="hero-avatar" src="/static/assets/img/landing/avatar.jpg" alt="">
           <div class="hero-chip chip-1">map / ml / ops</div>
           <div class="hero-chip chip-2">build → ship → learn</div>
+          <svg class="geo-compass" viewBox="0 0 48 48" aria-hidden="true">
+            <circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-opacity=".3"/>
+            <path d="M24 5l5 19-5-3-5 3z" fill="currentColor"/>
+            <circle cx="24" cy="24" r="2" fill="currentColor"/>
+            <path d="M24 43v-4M5 24h4M39 24h4" stroke="currentColor" stroke-opacity=".45" stroke-linecap="round"/>
+          </svg>
         </div>
       </div>
-      <div class="container scroll-cue" aria-hidden="true"><span>Scroll</span><span class="scroll-line"></span></div>
+      <div class="container scroll-cue" aria-hidden="true"><span>Scroll</span><span class="scroll-line"></span><span class="geo-coords">14.5995° N · 120.9842° E · WGS 84</span></div>
     </section>
 
     <!-- ABOUT -->
@@ -100,10 +106,80 @@
       </div>
     </section>
 
+    <!-- OFFERINGS -->
+    <section id="offerings" class="section section-offerings">
+      <div class="container">
+        <p class="section-label reveal">02 / Offerings</p>
+        <h2 class="section-title reveal">What I can do for you<span class="accent">.</span></h2>
+        <p class="section-intro reveal">Three areas I work in, backed by a decade of shipping geospatial, data and training work.</p>
+
+        <div class="offering-grid">
+          <article class="offering reveal">
+            <span class="offering-index">01</span>
+            <h3>Geospatial Development</h3>
+            <p>Enterprise GIS, remote sensing and geospatial data science — from satellite imagery backends and spatial analysis to web mapping applications.</p>
+            <ul class="offering-tags" aria-label="Geospatial services">
+              <li>Enterprise GIS</li>
+              <li>GIS/RS</li>
+              <li>GeoAI</li>
+              <li>Geospatial Data Science</li>
+            </ul>
+            <div class="offering-evidence">
+              <span class="offering-kicker">Roles</span>
+              <p>Science Research Specialist II, UP-TCAGP (2014–2017) · WebGIS Developer, UP-TCAGP, FilGeosolutions &amp; PHL Microsat · Geoscience Data Scientist, Iraya Energies · Co-founder &amp; CTO, Ausome Maps</p>
+            </div>
+            <div class="offering-evidence">
+              <span class="offering-kicker">Selected work</span>
+              <p><a href="https://github.com/lkpanganiban/tidal-oss" target="_blank" rel="noopener noreferrer">PhilSHORE OSS</a> · <a href="https://github.com/ausome-maps/TherapEase" target="_blank" rel="noopener noreferrer">TherapEase</a> · <a href="https://github.com/lkpanganiban/kabantayApp" target="_blank" rel="noopener noreferrer">KabantayApp</a> · <a href="https://github.com/lkpanganiban/HackTarlacApp" target="_blank" rel="noopener noreferrer">HackTarlacApp</a> · <a href="https://github.com/lkpanganiban/2026-30-day-map-challenge" target="_blank" rel="noopener noreferrer">30 Day Map Challenge</a> · <a href="https://github.com/lkpanganiban/pythonasia2026-intro-to-geoml" target="_blank" rel="noopener noreferrer">From Maps to Models</a></p>
+            </div>
+          </article>
+
+          <article class="offering reveal">
+            <span class="offering-index">02</span>
+            <h3>Data Crunching &amp; Engineering</h3>
+            <p>Data pipelines and warehousing for structured and unstructured data — ETL, on-demand processing and distributed workloads on cloud, hybrid or on-prem.</p>
+            <ul class="offering-tags" aria-label="Data engineering services">
+              <li>Data Pipelines</li>
+              <li>Data Warehousing</li>
+            </ul>
+            <div class="offering-evidence">
+              <span class="offering-kicker">Roles</span>
+              <p>Head of Cloud Infrastructure / Data Engineer, Iraya Energies (2019–2023) · Geoscience Data Scientist, Iraya Energies (2017–2019) · Data loading &amp; ingestion for SRA-YESS, UP-TCAGP</p>
+            </div>
+            <div class="offering-evidence">
+              <span class="offering-kicker">Selected work</span>
+              <p>ML ingestion &amp; Elasticdocs platforms (EAGE 2018, 2020, 2022) · <a href="https://github.com/lkpanganiban/playthrough-llama-index-langchain" target="_blank" rel="noopener noreferrer">LlamaIndex &amp; LangChain RAG pipelines</a> · <a href="https://github.com/lkpanganiban/openllama-experiment" target="_blank" rel="noopener noreferrer">OpenLlama Experiment</a> · Certified in ETL &amp; Data Pipelines (Airflow, Kafka) and Data Engineering — Coursera</p>
+            </div>
+          </article>
+
+          <article class="offering reveal">
+            <span class="offering-index">03</span>
+            <h3>Workshops</h3>
+            <p>Hands-on training in web development, data science and Python programming — for teams, conferences and classrooms.</p>
+            <ul class="offering-tags" aria-label="Workshop topics">
+              <li>Web Development</li>
+              <li>Data Science</li>
+              <li>Python Programming</li>
+            </ul>
+            <div class="offering-evidence">
+              <span class="offering-kicker">Roles</span>
+              <p>Chief Trainer &amp; Application Advisor, Iraya Energies (2023) — trained internal personnel and enterprise customers on products and services</p>
+            </div>
+            <div class="offering-evidence">
+              <span class="offering-kicker">Workshops &amp; talks</span>
+              <p>From Maps to Models workshop (PythonAsia 2026) · Overpass &amp; OSM in Python (PythonAsia 2026) · Energy in the Eyes of a Python Dev (PyCon APAC 2025) · From Field to the Cloud (PyCon APAC 2022) · Geo Data Science with Python (Pista ng Mapa 2019) · Developing PhilSHORE (PyCon PH 2016) · <a href="https://github.com/lkpanganiban/geopython-tutorial" target="_blank" rel="noopener noreferrer">Geopython Notebooks</a></p>
+            </div>
+          </article>
+        </div>
+
+        <p class="offering-cta reveal">Have a project in mind? <a href="mailto:engage@lkpanganiban.com">engage@lkpanganiban.com</a></p>
+      </div>
+    </section>
+
     <!-- PROJECTS -->
     <section id="projects" class="section section-projects">
       <div class="container">
-        <p class="section-label reveal">02 / Selected work</p>
+        <p class="section-label reveal">03 / Selected work</p>
         <h2 class="section-title reveal">Things I've built<span class="accent">.</span></h2>
         <p class="section-intro reveal">Open-source tools, mapping applications and experiments — a mix of production work and curiosity-driven code.</p>
 
@@ -232,7 +308,7 @@
     <!-- TALKS -->
     <section id="talks" class="section section-talks">
       <div class="container">
-        <p class="section-label reveal">03 / Speaking &amp; community</p>
+        <p class="section-label reveal">04 / Speaking &amp; community</p>
         <h2 class="section-title reveal">Sharing what I learn<span class="accent">.</span></h2>
         <div class="talk-list">
           <a class="talk reveal" href="https://talks.osgeo.org/foss4g-2026/talk/3E7SKZ/" target="_blank" rel="noopener noreferrer">
@@ -290,7 +366,7 @@
     <!-- CAREER -->
     <section id="career" class="section section-career">
       <div class="container">
-        <p class="section-label reveal">04 / Career</p>
+        <p class="section-label reveal">05 / Career</p>
         <h2 class="section-title reveal">Where I've been<span class="accent">.</span></h2>
         <ol class="timeline">
           <li class="timeline-item reveal">
@@ -333,7 +409,7 @@
     <!-- SKILLS -->
     <section id="skills" class="section section-skills">
       <div class="container">
-        <p class="section-label reveal">05 / Skills</p>
+        <p class="section-label reveal">06 / Skills</p>
         <h2 class="section-title reveal">The toolbox<span class="accent">.</span></h2>
         <p class="section-intro reveal">A spread of disciplines, from bytes on disk to models in production.</p>
         <div class="skill-groups">
