@@ -14,13 +14,9 @@
   <meta property="og:image" content="https://www.lkpanganiban.com/static/assets/img/landing/avatar.jpg">
   <title>Ian Panganiban — Software Engineer</title>
   <link rel="shortcut icon" href="/static/assets/img/favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Schibsted+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="/static/assets/img/landing/avatar.webp" as="image" type="image/webp">
   <link href="/static/css/portfolio.css" rel="stylesheet">
   <script defer src="/static/js/github_api.js"></script>
-  <!-- Google AdSense -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6336153797582067" crossorigin="anonymous"></script>
 </head>
 <body id="page-top" class="pf">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -91,7 +87,7 @@
         <div class="hero-visual" aria-hidden="true">
           <div class="hero-orbit orbit-a"></div>
           <div class="hero-orbit orbit-b"></div>
-          <img class="hero-avatar" src="/static/assets/img/landing/avatar.jpg" alt="" width="460" height="460">
+          <img class="hero-avatar" src="/static/assets/img/landing/avatar.webp" alt="" width="460" height="460" fetchpriority="high">
           <div class="hero-chip chip-1">map / ml / ops</div>
           <div class="hero-chip chip-2">build → ship → learn</div>
           <svg class="geo-compass" viewBox="0 0 48 48" aria-hidden="true">
