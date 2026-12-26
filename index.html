@@ -15,6 +15,8 @@
   <title>Ian Panganiban — Software Engineer</title>
   <link rel="shortcut icon" href="/static/assets/img/favicon.png">
   <link rel="preload" href="/static/assets/img/landing/avatar.webp" as="image" type="image/webp">
+  <link rel="preload" href="/static/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/static/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link href="/static/css/portfolio.css" rel="stylesheet">
   <script defer src="/static/js/github_api.js"></script>
 </head>
@@ -509,13 +511,18 @@
     </div>
   </footer>
 
-  <!-- Google analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PQC0GXQ1JC"></script>
+  <!-- Google analytics (loaded after load so it never delays the page) -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-PQC0GXQ1JC');
+    window.addEventListener('load', function () {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-PQC0GXQ1JC';
+      document.head.appendChild(s);
+    });
     document.getElementById('year').textContent = new Date().getFullYear();
     (function () {
       var toggle = document.getElementById('nav-toggle');
