@@ -30,7 +30,7 @@ Full-spectrum data developer: one person spanning geospatial development (GIS, r
 - The landing page (`index.html`) is a single scrollable page with anchored sections: About, Offerings, Selected Work, Talks & Community, Career, Skills, and footer CTAs to contact, blog, and privacy.
 - A legacy blog exists at `/blog/` (plus category paths `/python/`, `/machine-learning/`, `/database/`, `/devops/`, `/linux/`, `/discourse/`, `/data-science/`) on the older Jalpc/Jekyll template; RSS at `/feed.xml`, search index at `/search.json`, privacy policy at `/privacy/`, 404 at `/404.html`.
 - Visitors typically arrive from GitHub, conference talk pages, search, or direct links, and leave toward GitHub, talk pages, the blog, the résumé PDF, or email.
-- The site includes Google Analytics (G-PQC0GXQ1JC) and Google AdSense (ca-pub-6336153797582067); project star counts are fetched client-side from the public GitHub API.
+- Project star counts are fetched client-side from the public GitHub API.
 
 ## Capabilities and Constraints
 

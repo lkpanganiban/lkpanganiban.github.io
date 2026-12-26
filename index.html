@@ -511,18 +511,7 @@
     </div>
   </footer>
 
-  <!-- Google analytics (loaded after load so it never delays the page) -->
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-PQC0GXQ1JC');
-    window.addEventListener('load', function () {
-      var s = document.createElement('script');
-      s.async = true;
-      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-PQC0GXQ1JC';
-      document.head.appendChild(s);
-    });
     document.getElementById('year').textContent = new Date().getFullYear();
     (function () {
       var toggle = document.getElementById('nav-toggle');
